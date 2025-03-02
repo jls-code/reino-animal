@@ -1,7 +1,12 @@
-package paqAnimales;
+package es.iesjoseplanes.ed1dawdist.tarea4;
 
 public class Mamifero extends Animal {
 
+    public Mamifero(String nombre) {
+        super(nombre);
+    }
+    
+        
     @Override
     void reproducir() {
         System.out.println("La reproduccion es vivipara");
@@ -9,6 +14,6 @@ public class Mamifero extends Animal {
 
     @Override
     void relacionar(Animal m) {
-        System.out.println("Con el mamifero: " + m.nombre);
+        System.out.println("Con el mamifero: " + m.getNombre());
     }
 }
