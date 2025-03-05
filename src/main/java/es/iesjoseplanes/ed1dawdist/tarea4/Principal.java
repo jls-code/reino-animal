@@ -1,7 +1,15 @@
 package es.iesjoseplanes.ed1dawdist.tarea4;
 
+/**
+ *
+ * @author Steve
+ */
 public class Principal {
 
+    /**
+     *
+     * @param args
+     */
     public static void main(String[] args) {
 
 /*
