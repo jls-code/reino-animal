@@ -1,40 +1,33 @@
 package paqAnimales;
 
+/**
+ * Clase principal para ejecutar las pruebas del reino animal.
+ * @author Tu Nombre
+ */
 public class Principal {
 
     public static void main(String[] args) {
 
-/*
-Esquema de clases de reino-animal        
-                  Animal
-                    |
-                    |
-                Mamifero
-                /       \
-               /         \        
-          Perro          Gato
-*/
+        // Cambio de nombres de variables y uso de constructores con nombre
+        Animal animal = new Animal("Ser Vivo Genérico");
 
+        Mamifero mamifero = new Mamifero("Mamífero Base");
 
-        Animal ani = new Animal();
+        Perro toby = new Perro("Toby");
 
-        Mamifero mami = new Mamifero();
+        Gato isidoro = new Gato("Isidoro");
+        isidoro.setPelos(4); // Uso del setter corregido
 
-        Perro toby = new Perro();
-
-        Gato isidoro = new Gato();
-        isidoro.pelos = 4;
-
-        ani = isidoro;
+        animal = isidoro;
 
         Gato g;
-        g = (Gato) ani;
-        System.out.println("pelos de gato: " + g.pelos);
+        g = (Gato) animal;
+        System.out.println("pelos de gato: " + g.getPelos());
 
         Animal array[] = new Animal[4];
 
-        array[0] = ani;
-        array[1] = mami;
+        array[0] = animal;
+        array[1] = mamifero;
         array[2] = toby;
         array[3] = isidoro;
 
@@ -53,6 +46,5 @@ Esquema de clases de reino-animal
                 anigato.maullar();
             }
         }
-
     }
 }
