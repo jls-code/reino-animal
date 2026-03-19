@@ -1,8 +1,25 @@
 package paqAnimales;
 
+/**
+ * Representa a un Gato, descendiente de Mamífero.
+ * @author Tu Nombre
+ */
 public class Gato extends Mamifero {
 
-    public int pelos;
+    private int pelos; // Encapsulado: visibilidad privada
+
+    public Gato(String nombre) {
+        super(nombre);
+    }
+
+    // Getter y Setter para pelos
+    public int getPelos() {
+        return pelos;
+    }
+
+    public void setPelos(int pelos) {
+        this.pelos = pelos;
+    }
 
     @Override
     void dormir() {
@@ -15,7 +32,6 @@ public class Gato extends Mamifero {
 
     @Override
     void relacionar(Animal p) {
-        System.out.println("Con el gato: " + p.nombre);
+        System.out.println("Con el gato: " + p.getNombre());
     }
-
 }

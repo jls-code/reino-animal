@@ -1,6 +1,14 @@
 package paqAnimales;
 
+/**
+ * Representa a un Perro, descendiente de Mamífero.
+ * @author Tu Nombre
+ */
 public class Perro extends Mamifero {
+
+    public Perro(String nombre) {
+        super(nombre);
+    }
 
     @Override
     void dormir() {
@@ -17,11 +25,6 @@ public class Perro extends Mamifero {
 
     @Override
     void relacionar(Animal p) {
-        System.out.println("Con el perro: " + p.nombre);
+        System.out.println("Con el perro: " + p.getNombre());
     }
-
-    String ToString() {
-        return this.nombre;
-    }
-
 }
