@@ -1,7 +1,25 @@
 package es.educacionadistancia.ed1dawdist.tarea4;
 
+/**
+ * Clase principal del programa.
+ * Contiene el método main desde el que se crean y prueban
+ * los objetos del proyecto reino animal.
+ * 
+ * @author edwin
+ */
 public class Principal {
 
+    /**
+     * Constructor privado para evitar la creación de objetos de esta clase.
+     */
+    private Principal() {
+    }
+
+    /**
+     * Método principal del programa.
+     * 
+     * @param args argumentos de línea de comandos
+     */
     public static void main(String[] args) {
 
         /*
