@@ -1,5 +1,10 @@
 package es.iesjoseplanes.ed1dawdist.tarea4;
 
+/**
+ * Clase principal que ejecuta el programa y
+ * demuestra el funcionamiento de la jerarquía de clases
+ * del reino animal.
+ */
 public class Principal {
 
     public static void main(String[] args) {

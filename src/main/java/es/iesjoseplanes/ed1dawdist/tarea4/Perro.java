@@ -1,5 +1,10 @@
 package es.iesjoseplanes.ed1dawdist.tarea4;
 
+/**
+ * Clase que representa un perro.
+ * Hereda de Mamifero e incorpora comportamientos específicos
+ * como ladrar o gruñir.
+ */
 public class Perro extends Mamifero {
 
   public Perro( String nombre ) {
@@ -23,6 +28,12 @@ public class Perro extends Mamifero {
         System.out.println("Con el perro: " + p.getNombre());
     }
 
+
+  /**
+   * Devuelve una representación en texto del Perro.
+   *
+   * @return nombre del perro
+   */
     @Override
     public String toString() {
       return "Perro: " + this.getNombre();
